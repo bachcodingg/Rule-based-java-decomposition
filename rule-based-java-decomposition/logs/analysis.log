@@ -1,0 +1,28 @@
+2026-01-28 11:16:27,251 - __main__ - INFO - ======================================================================
+2026-01-28 11:16:27,251 - __main__ - INFO - Rule-Based Java Class Decomposition Tool
+2026-01-28 11:16:27,252 - __main__ - INFO - Version 2.0 - Research-Based Approach (2022-2023)
+2026-01-28 11:16:27,252 - __main__ - INFO - ======================================================================
+2026-01-28 11:16:27,252 - __main__ - INFO - Research Foundation:
+2026-01-28 11:16:27,252 - __main__ - INFO -   • Dewangan et al. (2023) - 4-level severity classification
+2026-01-28 11:16:27,252 - __main__ - INFO -   • Verma et al. (2023) - Priority scoring approach
+2026-01-28 11:16:27,252 - __main__ - INFO -   • Rao et al. (2023) - Empirical threshold validation
+2026-01-28 11:16:27,253 - __main__ - INFO -   • Gupta & Chauhan (2022) - Java-specific assessment
+2026-01-28 11:16:27,254 - __main__ - INFO - ======================================================================
+2026-01-28 11:16:27,254 - __main__ - INFO - ======================================================================
+2026-01-28 11:16:27,254 - __main__ - INFO - DEMO MODE: Analyzing Sample File
+2026-01-28 11:16:27,254 - __main__ - INFO - ======================================================================
+2026-01-28 11:16:27,254 - __main__ - INFO - Loading sample file: data\sample\UserService.java
+2026-01-28 11:16:27,254 - __main__ - INFO - 
+======================================================================
+2026-01-28 11:16:27,254 - __main__ - INFO - Step 1: Extracting Metrics
+2026-01-28 11:16:27,254 - __main__ - INFO - ======================================================================
+2026-01-28 11:16:27,255 - __main__ - ERROR - 
+Error: 'MetricExtractor' object has no attribute 'extract_metrics_from_file'
+Traceback (most recent call last):
+  File "D:\TUM\seminar\final\rule-based-java-decomposition\rule-based-java-decomposition\run_pipeline.py", line 404, in main
+    run_demo(config, logger)
+    ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\TUM\seminar\final\rule-based-java-decomposition\rule-based-java-decomposition\run_pipeline.py", line 254, in run_demo
+    metrics = extractor.extract_metrics_from_file(sample_file)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'MetricExtractor' object has no attribute 'extract_metrics_from_file'
